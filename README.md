@@ -35,14 +35,10 @@
    до надписи FASTBOOT, подключите кабель.
 4. Запустите `MI-TECH_Xiaomi18ProMax.bat` и следуйте подсказкам. Подробная инструкция — в `README_RU.txt` внутри комплекта.
 
-## Xiaomi 18 Pro Max — modem fix
-
-`Xiaomi18ProMax_CN_Modem_Fix_4.0.29.zip` — в Releases; инструкция та же, что для 18 Pro.
-
 ## Если после обновления пропала связь
 
 Обновление по воздуху снова записывает глобальный модем. Верните китайский модем пакетом
-(компьютер, fastboot, две минуты): `Xiaomi18Pro_CN_Modem_Fix_4.0.29.zip` — в Releases.
+(компьютер, fastboot, две минуты): `Xiaomi18Pro_CN_Modem_Fix_4.0.29.zip` для 18 Pro и `Xiaomi18ProMax_CN_Modem_Fix_4.0.29.zip` для 18 Pro Max — в Releases.
 Чтобы этого не случилось, выключите автозагрузку обновлений в приложении «Обновление».
 
 ## Важно
