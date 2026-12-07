@@ -16,7 +16,7 @@
 ## Xiaomi 18 Pro
 
 1. Скачайте комплект MI-TECH (167 МБ) и распакуйте в простую папку, например `C:\mitech`:
-   https://github.com/jbehruz02-ctrl/mitech-xiaomi18-ru/releases/download/ru-cnmodem-4.0.2.0/MI-TECH_Xiaomi18Pro_RU_CNmodem_4.0.2.0.zip
+   https://github.com/jbehruz02-ctrl/mitech-xiaomi18-ru/releases/download/ru-cnmodem-4.0.2.0/MI-TECH_Xiaomi18Pro_RU_CNmodem_4.0.2.0_v2.zip
 2. Скачайте официальную прошивку (13,8 ГБ) с сервера Xiaomi:
    https://cdnorg.d.miui.com/OS4.0.2.0.XFRRUXM/hongkong_ru_global_images_OS4.0.2.0.XFRRUXM_20261122.0000.00_17.0_ru_37479a4e38.tgz
    md5: `37479a4e38026e163af890458f183e2d`
@@ -27,13 +27,17 @@
 ## Xiaomi 18 Pro Max
 
 1. Скачайте комплект MI-TECH (162 МБ) и распакуйте в простую папку, например `C:\mitech`:
-   https://github.com/jbehruz02-ctrl/mitech-xiaomi18-ru/releases/download/ru-cnmodem-4.0.2.0/MI-TECH_Xiaomi18ProMax_RU_CNmodem_4.0.2.0.zip
+   https://github.com/jbehruz02-ctrl/mitech-xiaomi18-ru/releases/download/ru-cnmodem-4.0.2.0/MI-TECH_Xiaomi18ProMax_RU_CNmodem_4.0.2.0_v2.zip
 2. Скачайте официальную прошивку (13,9 ГБ) с сервера Xiaomi:
    https://cdnorg.d.miui.com/OS4.0.2.0.XEORUXM/madrid_ru_global_images_OS4.0.2.0.XEORUXM_20261122.0000.00_17.0_ru_e869869650.tgz
    md5: `e8698696505e19f3054b7f0173b882a4`
 3. Положите архив прошивки в папку с комплектом. Выключите телефон, зажмите **громкость вниз + питание**
    до надписи FASTBOOT, подключите кабель.
 4. Запустите `MI-TECH_Xiaomi18ProMax.bat` и следуйте подсказкам. Подробная инструкция — в `README_RU.txt` внутри комплекта.
+
+## Файлы для MI-TECH
+
+Сценарий создаёт в папке комплекта `session_log.txt` (журнал сценария), `device_info.txt` (сведения о телефоне) и `flash_log.txt` (журнал прошивки). Если что-то пошло не так или MI-TECH просит — отправьте эти файлы. **Для Xiaomi 18 Pro Max:** отправьте `device_info.txt` и `session_log.txt` до того, как набирать YES, и дождитесь ответа.
 
 ## Если после обновления пропала связь
 
