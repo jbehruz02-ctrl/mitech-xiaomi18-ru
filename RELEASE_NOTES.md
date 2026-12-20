@@ -1,0 +1,27 @@
+**Обновление 20.12.2026 — для Xiaomi 18 Pro Max выпущена версия 3 комплекта:** `MI-TECH_Xiaomi18ProMax_AnyFirmware_v3.zip` — принимает и прошивает **любую официальную прошивку** для 18 Pro Max (архив `madrid*.tgz`): Россия, Глобал, Китай (Mi). Сборки Россия и Глобал прошиваются вместе с китайским модемом, китайские — как есть. Рекомендуемая сборка России по-прежнему сверяется по размеру и md5. Комплект версии 2 (только Россия 4.0.2.0) остаётся в релизе для совместимости.
+
+| Телефон | Комплект MI-TECH (рекомендуемый) | sha256 |
+|---|---|---|
+| Xiaomi 18 Pro Max, любая прошивка | [MI-TECH_Xiaomi18ProMax_AnyFirmware_v3.zip](https://github.com/jbehruz02-ctrl/mitech-xiaomi18-ru/releases/download/ru-cnmodem-4.0.2.0/MI-TECH_Xiaomi18ProMax_AnyFirmware_v3.zip) (162 МБ) | f04fd8b17a2d11c173acb394805eb526feb0985a66e2d54bcc37c5eb73e3c02e |
+
+---
+
+Комплекты версии 2 для Xiaomi 18 Pro и 18 Pro Max (китайская версия): прошивка региона Россия OS4.0.2.0 + китайский модем.
+
+**Что нужно сделать:** скачать комплект, скачать официальную прошивку по ссылке ниже, положить архив рядом с комплектом и запустить сценарий. Подробности — в README и в README_RU.txt внутри комплекта. Загрузчик телефона должен быть разблокирован. Все данные телефона стираются.
+
+Сценарий ведёт журнал `session_log.txt`, сохраняет сведения о телефоне `device_info.txt` и журнал прошивки `flash_log.txt` — их отправляют в MI-TECH, если что-то пошло не так или по запросу (для Xiaomi 18 Pro Max — до запуска прошивки).
+
+| Телефон | Комплект MI-TECH | Официальная прошивка (Xiaomi) | md5 архива |
+|---|---|---|---|
+| Xiaomi 18 Pro | MI-TECH_Xiaomi18Pro_RU_CNmodem_4.0.2.0_v2.zip (167 МБ) | https://cdnorg.d.miui.com/OS4.0.2.0.XFRRUXM/hongkong_ru_global_images_OS4.0.2.0.XFRRUXM_20261122.0000.00_17.0_ru_37479a4e38.tgz | 37479a4e38026e163af890458f183e2d |
+| Xiaomi 18 Pro Max | MI-TECH_Xiaomi18ProMax_RU_CNmodem_4.0.2.0_v2.zip (162 МБ) | https://cdnorg.d.miui.com/OS4.0.2.0.XEORUXM/madrid_ru_global_images_OS4.0.2.0.XEORUXM_20261122.0000.00_17.0_ru_e869869650.tgz | e8698696505e19f3054b7f0173b882a4 |
+
+Дополнительно — возврат китайского модема после обновления по воздуху: `Xiaomi18Pro_CN_Modem_Fix_4.0.29.zip` (Xiaomi 18 Pro), `Xiaomi18ProMax_CN_Modem_Fix_4.0.29.zip` (Xiaomi 18 Pro Max).
+
+Контрольные суммы (sha256):
+
+- MI-TECH_Xiaomi18Pro_RU_CNmodem_4.0.2.0_v2.zip — 255782f6e5c72789d6eaa41b6d6fe804669579561211217771f343fe55dcbbda
+- MI-TECH_Xiaomi18ProMax_RU_CNmodem_4.0.2.0_v2.zip — 682a3a01713c25d212d98203698eb20b1709fe8b1872d0d279b70430f946d994
+- Xiaomi18Pro_CN_Modem_Fix_4.0.29.zip — 7f3106bbb050c90309369cf495addd7ff3ec91638ecbc1939140f2e363e00858
+- Xiaomi18ProMax_CN_Modem_Fix_4.0.29.zip — 4f3272d3e563db8100fbcb227c4123d7113e0417ac0bb2f805521bd0b8a27ec7
